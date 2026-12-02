@@ -1,0 +1,16 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Backup e file temporanei
+*.bak
+*.tmp
+*.backup.json
+
+# Dati personali: non committare mai export con il proprio vocabolario
+*-backup*.json
+mio-vocabolario*.csv
